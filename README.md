@@ -37,6 +37,6 @@ A modular Python CLI application for placing orders on the Binance Futures Testn
 The bot uses a dual-stream logger that captures every API request and response into trading_bot.log for auditing, while simultaneously streaming high-level status updates to the console.
 
 
-## ⚠️ Important Notes
+## Important Notes
 - **Precision:** Ensure your quantity and price follow Binance's step-size rules for the specific symbol (e.g., BTCUSDT typically allows 3 decimal places for quantity).
 - **Asset Balance:** Ensure your Testnet USDT balance is topped up via the "Faucet" on the Binance Testnet dashboard to cover the 100 USDT minimum notional requirement.
